@@ -894,6 +894,19 @@
     ]
   },
   {
+    "date": "2027-04-02",
+    "band": "FLORENCE ROAD",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/florence-road/"
+      }
+    ]
+  },
+  {
     "date": "2027-04-10",
     "band": "Oh Hiroshima",
     "venue": "AN Club, Athens",
@@ -1046,19 +1059,6 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/9/13/27603"
-      }
-    ]
-  },
-  {
-    "date": "2027-11-28",
-    "band": "Eddie Dark | Special guest Veslemes",
-    "venue": "Venue TBA, Athens",
-    "city": "athens",
-    "source": "Floyd",
-    "links": [
-      {
-        "source": "Floyd",
-        "url": "https://www.floyd.gr/event/eddie-dark/"
       }
     ]
   }
