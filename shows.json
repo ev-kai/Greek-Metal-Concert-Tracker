@@ -1,23 +1,6 @@
 [
   {
     "date": "2026-11-30",
-    "band": "Atrophy",
-    "venue": "AN Club, Athens",
-    "city": "athens",
-    "source": "Rocking.gr Agenda",
-    "links": [
-      {
-        "source": "Rocking.gr Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/11/30/27575"
-      },
-      {
-        "source": "Rocking.gr Future Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/11/30/27575"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-30",
     "band": "Buy Tickets",
     "venue": "Eightball Club, Thessaloniki",
     "city": "thessaloniki",
@@ -43,29 +26,16 @@
     ]
   },
   {
-    "date": "2026-11-30",
-    "band": "Flotsam And Jetsam, Whiplash",
-    "venue": "Eightball, Thessaloniki",
-    "city": "thessaloniki",
-    "source": "Rocking.gr Agenda",
-    "links": [
-      {
-        "source": "Rocking.gr Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/11/30/27379"
-      },
-      {
-        "source": "Rocking.gr Future Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/11/30/27379"
-      }
-    ]
-  },
-  {
     "date": "2026-12-03",
     "band": "Black Curse, Cursed Blood",
     "venue": "AN Club, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/3/27598"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/3/27598"
@@ -90,8 +60,12 @@
     "band": "Cabaret Voltaire, In Trance 95",
     "venue": "FLOYD, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/3/27610"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/3/27610"
@@ -103,8 +77,12 @@
     "band": "Panzerfaust, Nihilism, Inner Darkness",
     "venue": "Temple, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/3/27599"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/3/27599"
@@ -129,8 +107,12 @@
     "band": "The Ocean, Psychonaut, The Devil's Trade",
     "venue": "Gagarin 205, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/3/27392"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/3/27392"
@@ -140,10 +122,14 @@
   {
     "date": "2026-12-04",
     "band": "Dead Moon Night with Toody Cole & Her Band, Jenny Don't Αnd Τhe Spurs Aθήνα",
-    "venue": "AN Club, Other city, Other city, Other city",
+    "venue": "AN Club, Other city, Other city, Other city, Other city",
     "city": "other",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/4/27611"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/4/27611"
@@ -168,8 +154,12 @@
     "band": "Fundracar, Mazoha",
     "venue": "Fuzz Club, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/5/27592"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/5/27592"
@@ -181,8 +171,12 @@
     "band": "Mother of Millions, Universe217, Altar of the Stag",
     "venue": "Eightball, Thessaloniki",
     "city": "thessaloniki",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/5/27458"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/5/27458"
@@ -194,8 +188,12 @@
     "band": "Stoned Jesus, Monolord",
     "venue": "Gazarte, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/5/27601"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/5/27601"
@@ -207,8 +205,12 @@
     "band": "Nazareth",
     "venue": "Fuzz Club, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/6/27265"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/6/27265"
@@ -224,8 +226,12 @@
     "band": "SPK",
     "venue": "Temple, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/6/27474"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/6/27474"
@@ -237,8 +243,12 @@
     "band": "Kovacs",
     "venue": "Gagarin 205, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/7/27387"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/7/27387"
@@ -276,8 +286,12 @@
     "band": "Discharge, Panx Romana",
     "venue": "Fuzz Club, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/11/27568"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/11/27568"
@@ -317,10 +331,14 @@
   {
     "date": "2026-12-13",
     "band": "Discharge, Aias Marinos Punk Trio Ιωάννινα",
-    "venue": "Stage Ioannina, Other city, Other city, Other city",
+    "venue": "Stage Ioannina, Other city, Other city, Other city, Other city",
     "city": "other",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/13/27570"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/13/27570"
@@ -332,8 +350,12 @@
     "band": "Memorials, Masturbation Goes Cloud",
     "venue": "AN Club, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/13/27471"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/13/27471"
@@ -358,8 +380,12 @@
     "band": "Old Man’s Child, Yoth Iria, Decipher",
     "venue": "Gagarin 205, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/18/27396"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/18/27396"
@@ -371,8 +397,12 @@
     "band": "Pagan",
     "venue": "Fuzz Club Από 14,30 e, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/18/27586"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/18/27586"
@@ -410,8 +440,12 @@
     "band": "Chelsea Wolfe, A.A. Williams",
     "venue": "FLOYD, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/19/27406"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/19/27406"
@@ -423,24 +457,15 @@
     "band": "God Is An Astronaut",
     "venue": "Gagarin 205, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/19/27464"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/19/27464"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-19",
-    "band": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/"
       }
     ]
   },
@@ -449,8 +474,12 @@
     "band": "inner:i, Hypostasis, Infected Minds",
     "venue": "Temple, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/20/27590"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/20/27590"
@@ -462,8 +491,12 @@
     "band": "1000mods",
     "venue": "FLOYD, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/24/27534"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/24/27534"
@@ -484,6 +517,23 @@
       {
         "source": "Fuzz Club",
         "url": "https://www.fuzzclub.gr/event/tribute-to-ozzy-osbourne/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "band": "Tribute to Dimebag: Domination Inc., Panic Alarm, Call Of The Void, Crawl, Ecstasy",
+    "venue": "AN Club 10€, Athens",
+    "city": "athens",
+    "source": "Rocking.gr Agenda",
+    "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/30/27620"
+      },
+      {
+        "source": "Rocking.gr Future Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/30/27620"
       }
     ]
   },
@@ -633,10 +683,14 @@
   {
     "date": "2027-02-20",
     "band": "Villagers Of Ioannina City",
-    "venue": "Venue TBA, Athens",
+    "venue": "Floyd, Athens",
     "city": "athens",
-    "source": "Floyd",
+    "source": "Rocking.gr Future Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Future Agenda",
+        "url": "https://www.rocking.gr/agenda/2027/2/20/27623"
+      },
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/villagers-of-ioannina-city/"
@@ -666,6 +720,19 @@
       {
         "source": "Gagarin 205",
         "url": "https://gagarin205.gr/event/up-the-hammers-xxi/"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-05",
+    "band": "The Nosferatu, Reflection Black",
+    "venue": "Temple, Athens",
+    "city": "athens",
+    "source": "Rocking.gr Future Agenda",
+    "links": [
+      {
+        "source": "Rocking.gr Future Agenda",
+        "url": "https://www.rocking.gr/agenda/2027/3/5/27624"
       }
     ]
   },
@@ -757,23 +824,6 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/3/19/27559"
-      },
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/tarja/"
-      }
-    ]
-  },
-  {
-    "date": "2027-03-20",
-    "band": "IGORRR",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/igorrr/"
       }
     ]
   },
@@ -873,28 +923,28 @@
     ]
   },
   {
-    "date": "2027-03-31",
-    "band": "MOONSPELL +IOTUNN +TODOMAL",
-    "venue": "Gagarin 205, Athens",
+    "date": "2027-04-02",
+    "band": "Storming The Gates Festival: Sad, Infernal Storm, Ktinos, Egata",
+    "venue": "Temple, Athens",
     "city": "athens",
-    "source": "Gagarin 205 Announcements",
+    "source": "Rocking.gr Future Agenda",
     "links": [
       {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/moonspell-iotunn-todomal/"
+        "source": "Rocking.gr Future Agenda",
+        "url": "https://www.rocking.gr/agenda/2027/4/2/27621"
       }
     ]
   },
   {
-    "date": "2027-04-02",
-    "band": "FLORENCE ROAD",
-    "venue": "Gagarin 205, Athens",
+    "date": "2027-04-03",
+    "band": "Storming The Gates Festival: Serpent Noir, Akrotheism, Imperium Infernalis, Aphorism",
+    "venue": "Temple, Athens",
     "city": "athens",
-    "source": "Gagarin 205 Announcements",
+    "source": "Rocking.gr Future Agenda",
     "links": [
       {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/florence-road/"
+        "source": "Rocking.gr Future Agenda",
+        "url": "https://www.rocking.gr/agenda/2027/4/3/27622"
       }
     ]
   },
@@ -934,19 +984,6 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/4/24/27439"
-      }
-    ]
-  },
-  {
-    "date": "2027-05-07",
-    "band": "AS I LAY DYING",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
       }
     ]
   },
@@ -1025,19 +1062,6 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/9/12/27604"
-      }
-    ]
-  },
-  {
-    "date": "2027-09-13",
-    "band": "KARNIVOOL",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/karnivool/"
       }
     ]
   },
