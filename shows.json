@@ -1,31 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "band": "Buy Tickets",
-    "venue": "Eightball Club, Thessaloniki",
-    "city": "thessaloniki",
-    "source": "Eightball Club",
-    "links": [
-      {
-        "source": "Eightball Club",
-        "url": "https://cometogether.live/el/event/6373/flotsam-jetsam-whiplash-live-in-salonica-30-11-2026?fbclid=IwY2xjawTxltlwZG9mBWV4dG4DYWVtAjEwAGJyaWQRMUQ5U0V3Y1VCaHVNa21ISTRzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEezOMDTf9FzGRLkN8t4umNrqmTdgvbolw89MNiVGJyuCuoD7Wa3i54SUWoShI_aem_yvUNaKcPpWV8BfnsHQhs9Q"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "band": "FLOTSAM & JETSAM – WHIPLASH Live in SALONICA",
-    "venue": "Eightball Club, Thessaloniki",
-    "city": "thessaloniki",
-    "source": "Eightball Club",
-    "links": [
-      {
-        "source": "Eightball Club",
-        "url": "https://eightballclub.gr/event/flotsam-jetsam-whiplash-live-in-salonica-30-11-2026/"
-      }
-    ]
-  },
-  {
     "date": "2026-12-03",
     "band": "Black Curse, Cursed Blood",
     "venue": "AN Club, Athens",
@@ -470,6 +444,19 @@
     ]
   },
   {
+    "date": "2026-12-19",
+    "band": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "band": "inner:i, Hypostasis, Infected Minds",
     "venue": "Temple, Athens",
@@ -829,6 +816,19 @@
   },
   {
     "date": "2027-03-20",
+    "band": "IGORRR",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/igorrr/"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-20",
     "band": "Igorrr, Secret Chiefs 3, Fange",
     "venue": "Gagarin 205, Athens",
     "city": "athens",
@@ -923,6 +923,32 @@
     ]
   },
   {
+    "date": "2027-03-31",
+    "band": "MOONSPELL +IOTUNN +TODOMAL",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/moonspell-iotunn-todomal/"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-02",
+    "band": "FLORENCE ROAD",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/florence-road/"
+      }
+    ]
+  },
+  {
     "date": "2027-04-02",
     "band": "Storming The Gates Festival: Sad, Infernal Storm, Ktinos, Egata",
     "venue": "Temple, Athens",
@@ -984,6 +1010,19 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/4/24/27439"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-07",
+    "band": "AS I LAY DYING",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
       }
     ]
   },
