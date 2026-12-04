@@ -2,14 +2,10 @@
   {
     "date": "2026-12-04",
     "band": "Dead Moon Night with Toody Cole & Her Band, Jenny Don't Αnd Τhe Spurs Aθήνα",
-    "venue": "AN Club, Other city, Other city, Other city, Other city",
+    "venue": "AN Club, Other city, Other city, Other city",
     "city": "other",
-    "source": "Rocking.gr Agenda",
+    "source": "Rocking.gr Future Agenda",
     "links": [
-      {
-        "source": "Rocking.gr Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/4/27611"
-      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/4/27611"
@@ -473,8 +469,12 @@
     "band": "Clan of Xymox",
     "venue": "Temple, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2027/1/9/27459"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/1/9/27459"
@@ -884,32 +884,6 @@
     ]
   },
   {
-    "date": "2027-03-31",
-    "band": "MOONSPELL +IOTUNN +TODOMAL",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/moonspell-iotunn-todomal/"
-      }
-    ]
-  },
-  {
-    "date": "2027-04-02",
-    "band": "FLORENCE ROAD",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/florence-road/"
-      }
-    ]
-  },
-  {
     "date": "2027-04-02",
     "band": "Storming The Gates Festival: Sad, Infernal Storm, Ktinos, Egata",
     "venue": "Temple, Athens",
@@ -975,19 +949,6 @@
     ]
   },
   {
-    "date": "2027-05-07",
-    "band": "AS I LAY DYING",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
-      }
-    ]
-  },
-  {
     "date": "2027-05-15",
     "band": "Crimson Glory, Omen",
     "venue": "Principal Club Theater: Mylos Area, Thessaloniki",
@@ -997,19 +958,6 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/5/15/27595"
-      }
-    ]
-  },
-  {
-    "date": "2027-05-21",
-    "band": "VED BUENS ENDE",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/ved-buens-ende/"
       }
     ]
   },
@@ -1075,19 +1023,6 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/9/12/27604"
-      }
-    ]
-  },
-  {
-    "date": "2027-09-13",
-    "band": "KARNIVOOL",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/karnivool/"
       }
     ]
   },
