@@ -1,99 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "band": "Black Curse, Cursed Blood",
-    "venue": "AN Club, Athens",
-    "city": "athens",
-    "source": "Rocking.gr Agenda",
-    "links": [
-      {
-        "source": "Rocking.gr Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/3/27598"
-      },
-      {
-        "source": "Rocking.gr Future Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/3/27598"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "band": "Cabaret Voltaire",
-    "venue": "Venue TBA, Athens",
-    "city": "athens",
-    "source": "Floyd",
-    "links": [
-      {
-        "source": "Floyd",
-        "url": "https://www.floyd.gr/event/cabaret-voltaire/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "band": "Cabaret Voltaire, In Trance 95",
-    "venue": "FLOYD, Athens",
-    "city": "athens",
-    "source": "Rocking.gr Agenda",
-    "links": [
-      {
-        "source": "Rocking.gr Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/3/27610"
-      },
-      {
-        "source": "Rocking.gr Future Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/3/27610"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "band": "Panzerfaust, Nihilism, Inner Darkness",
-    "venue": "Temple, Athens",
-    "city": "athens",
-    "source": "Rocking.gr Agenda",
-    "links": [
-      {
-        "source": "Rocking.gr Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/3/27599"
-      },
-      {
-        "source": "Rocking.gr Future Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/3/27599"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "band": "THE OCEAN",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/the-ocean/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-03",
-    "band": "The Ocean, Psychonaut, The Devil's Trade",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Rocking.gr Agenda",
-    "links": [
-      {
-        "source": "Rocking.gr Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/3/27392"
-      },
-      {
-        "source": "Rocking.gr Future Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/3/27392"
-      }
-    ]
-  },
-  {
     "date": "2026-12-04",
     "band": "Dead Moon Night with Toody Cole & Her Band, Jenny Don't Αnd Τhe Spurs Aθήνα",
     "venue": "AN Club, Other city, Other city, Other city, Other city",
@@ -444,6 +350,19 @@
     ]
   },
   {
+    "date": "2026-12-19",
+    "band": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "band": "inner:i, Hypostasis, Infected Minds",
     "venue": "Temple, Athens",
@@ -516,8 +435,12 @@
     "band": "Clan of Xymox",
     "venue": "Temple, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2027/1/9/27459"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/1/9/27459"
@@ -603,6 +526,19 @@
     ]
   },
   {
+    "date": "2027-02-06",
+    "band": "Panx Romana, Στράφι, Κροταλίας, Junior Mobsters",
+    "venue": "AN Club 12€, Athens",
+    "city": "athens",
+    "source": "Rocking.gr Future Agenda",
+    "links": [
+      {
+        "source": "Rocking.gr Future Agenda",
+        "url": "https://www.rocking.gr/agenda/2027/2/6/27631"
+      }
+    ]
+  },
+  {
     "date": "2027-02-11",
     "band": "Black Veil Brides",
     "venue": "FLOYD, Athens",
@@ -638,6 +574,23 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/2/12/27490"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-14",
+    "band": "Grandson",
+    "venue": "Gagarin 205 Από 26 €, Athens",
+    "city": "athens",
+    "source": "Rocking.gr Future Agenda",
+    "links": [
+      {
+        "source": "Rocking.gr Future Agenda",
+        "url": "https://www.rocking.gr/agenda/2027/2/14/27633"
+      },
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/grandson-2/"
       }
     ]
   },
@@ -897,6 +850,32 @@
     ]
   },
   {
+    "date": "2027-03-31",
+    "band": "MOONSPELL +IOTUNN +TODOMAL",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/moonspell-iotunn-todomal/"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-02",
+    "band": "FLORENCE ROAD",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/florence-road/"
+      }
+    ]
+  },
+  {
     "date": "2027-04-02",
     "band": "Storming The Gates Festival: Sad, Infernal Storm, Ktinos, Egata",
     "venue": "Temple, Athens",
@@ -988,6 +967,19 @@
     ]
   },
   {
+    "date": "2027-05-21",
+    "band": "VED BUENS ENDE",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/ved-buens-ende/"
+      }
+    ]
+  },
+  {
     "date": "2027-05-24",
     "band": "Nevermore",
     "venue": "Gagarin 205, Athens",
@@ -1062,6 +1054,19 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/9/13/27603"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-03",
+    "band": "Cabaret Voltaire",
+    "venue": "Venue TBA, Athens",
+    "city": "athens",
+    "source": "Floyd",
+    "links": [
+      {
+        "source": "Floyd",
+        "url": "https://www.floyd.gr/event/cabaret-voltaire/"
       }
     ]
   }
