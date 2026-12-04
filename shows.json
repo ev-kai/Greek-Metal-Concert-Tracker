@@ -197,6 +197,23 @@
   },
   {
     "date": "2026-12-12",
+    "band": "1000 Mods, Rainyard",
+    "venue": "Principal Club Theater 16 € / 18 €, Thessaloniki",
+    "city": "thessaloniki",
+    "source": "Rocking.gr Agenda",
+    "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/12/27637"
+      },
+      {
+        "source": "Rocking.gr Future Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/12/27637"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
     "band": "NOUVELLE VAGUE",
     "venue": "Venue TBA, Athens",
     "city": "athens",
@@ -303,6 +320,23 @@
     ]
   },
   {
+    "date": "2026-12-18",
+    "band": "Ντόπιο Χάρντκορ Φεστ: My Turn, The Vagabonds 77, Malignant κ.α.",
+    "venue": "AN Club 10 €, Athens",
+    "city": "athens",
+    "source": "Rocking.gr Agenda",
+    "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/18/27638"
+      },
+      {
+        "source": "Rocking.gr Future Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/18/27638"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "band": "Chelsea Wolfe",
     "venue": "Venue TBA, Athens",
@@ -350,19 +384,6 @@
     ]
   },
   {
-    "date": "2026-12-19",
-    "band": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/"
-      }
-    ]
-  },
-  {
     "date": "2026-12-20",
     "band": "inner:i, Hypostasis, Infected Minds",
     "venue": "Temple, Athens",
@@ -376,6 +397,23 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/20/27590"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "band": "Το Χριστουγεννιάτικο Παζάρι Δίσκων Του AN CLUB",
+    "venue": "AN Club 3 €, Athens",
+    "city": "athens",
+    "source": "Rocking.gr Agenda",
+    "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/20/27635"
+      },
+      {
+        "source": "Rocking.gr Future Agenda",
+        "url": "https://www.rocking.gr/agenda/2026/12/20/27635"
       }
     ]
   },
@@ -435,12 +473,8 @@
     "band": "Clan of Xymox",
     "venue": "Temple, Athens",
     "city": "athens",
-    "source": "Rocking.gr Agenda",
+    "source": "Rocking.gr Future Agenda",
     "links": [
-      {
-        "source": "Rocking.gr Agenda",
-        "url": "https://www.rocking.gr/agenda/2027/1/9/27459"
-      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/1/9/27459"
@@ -1046,6 +1080,19 @@
   },
   {
     "date": "2027-09-13",
+    "band": "KARNIVOOL",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/karnivool/"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-13",
     "band": "Karnivool, Wheel",
     "venue": "Gagarin, Athens",
     "city": "athens",
@@ -1054,19 +1101,6 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/9/13/27603"
-      }
-    ]
-  },
-  {
-    "date": "2027-12-03",
-    "band": "Cabaret Voltaire",
-    "venue": "Venue TBA, Athens",
-    "city": "athens",
-    "source": "Floyd",
-    "links": [
-      {
-        "source": "Floyd",
-        "url": "https://www.floyd.gr/event/cabaret-voltaire/"
       }
     ]
   }
