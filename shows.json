@@ -180,6 +180,19 @@
   },
   {
     "date": "2026-12-18",
+    "band": "OLD MAN’S CHILD",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/old-mans-child/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
     "band": "Old Man’s Child, Yoth Iria, Decipher",
     "venue": "Gagarin 205, Athens",
     "city": "athens",
@@ -286,6 +299,19 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/19/27464"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "band": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/"
       }
     ]
   },
@@ -851,6 +877,19 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/4/24/27439"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-07",
+    "band": "AS I LAY DYING",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
       }
     ]
   },
