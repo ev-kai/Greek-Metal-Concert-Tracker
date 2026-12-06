@@ -1,69 +1,5 @@
 [
   {
-    "date": "2026-12-05",
-    "band": "FUNDRACAR",
-    "venue": "Fuzz Club, Athens",
-    "city": "athens",
-    "source": "Fuzz Club",
-    "links": [
-      {
-        "source": "Fuzz Club",
-        "url": "https://www.fuzzclub.gr/event/fundracar/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "band": "Fundracar, Mazoha",
-    "venue": "Fuzz Club, Athens",
-    "city": "athens",
-    "source": "Rocking.gr Agenda",
-    "links": [
-      {
-        "source": "Rocking.gr Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/5/27592"
-      },
-      {
-        "source": "Rocking.gr Future Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/5/27592"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "band": "Mother of Millions, Universe217, Altar of the Stag",
-    "venue": "Eightball, Thessaloniki",
-    "city": "thessaloniki",
-    "source": "Rocking.gr Agenda",
-    "links": [
-      {
-        "source": "Rocking.gr Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/5/27458"
-      },
-      {
-        "source": "Rocking.gr Future Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/5/27458"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-05",
-    "band": "Stoned Jesus, Monolord",
-    "venue": "Gazarte, Athens",
-    "city": "athens",
-    "source": "Rocking.gr Agenda",
-    "links": [
-      {
-        "source": "Rocking.gr Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/5/27601"
-      },
-      {
-        "source": "Rocking.gr Future Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/5/27601"
-      }
-    ]
-  },
-  {
     "date": "2026-12-06",
     "band": "Nazareth",
     "venue": "Fuzz Club, Athens",
@@ -244,19 +180,6 @@
   },
   {
     "date": "2026-12-18",
-    "band": "OLD MAN’S CHILD",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/old-mans-child/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-18",
     "band": "Old Man’s Child, Yoth Iria, Decipher",
     "venue": "Gagarin 205, Athens",
     "city": "athens",
@@ -363,19 +286,6 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2026/12/19/27464"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-19",
-    "band": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/"
       }
     ]
   },
@@ -945,19 +855,6 @@
     ]
   },
   {
-    "date": "2027-05-07",
-    "band": "AS I LAY DYING",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
-      }
-    ]
-  },
-  {
     "date": "2027-05-15",
     "band": "Crimson Glory, Omen",
     "venue": "Principal Club Theater: Mylos Area, Thessaloniki",
@@ -1037,19 +934,6 @@
   },
   {
     "date": "2027-09-13",
-    "band": "KARNIVOOL",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/karnivool/"
-      }
-    ]
-  },
-  {
-    "date": "2027-09-13",
     "band": "Karnivool, Wheel",
     "venue": "Gagarin, Athens",
     "city": "athens",
@@ -1058,6 +942,19 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/9/13/27603"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-05",
+    "band": "FUNDRACAR",
+    "venue": "Venue TBA, Athens",
+    "city": "athens",
+    "source": "Fuzz Club",
+    "links": [
+      {
+        "source": "Fuzz Club",
+        "url": "https://www.fuzzclub.gr/event/fundracar/"
       }
     ]
   }
