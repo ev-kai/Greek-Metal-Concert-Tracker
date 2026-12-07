@@ -1,43 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "band": "Nazareth",
-    "venue": "Fuzz Club, Athens",
-    "city": "athens",
-    "source": "Rocking.gr Agenda",
-    "links": [
-      {
-        "source": "Rocking.gr Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/6/27265"
-      },
-      {
-        "source": "Rocking.gr Future Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/6/27265"
-      },
-      {
-        "source": "Fuzz Club",
-        "url": "https://www.fuzzclub.gr/event/nazareth/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-06",
-    "band": "SPK",
-    "venue": "Temple, Athens",
-    "city": "athens",
-    "source": "Rocking.gr Agenda",
-    "links": [
-      {
-        "source": "Rocking.gr Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/6/27474"
-      },
-      {
-        "source": "Rocking.gr Future Agenda",
-        "url": "https://www.rocking.gr/agenda/2026/12/6/27474"
-      }
-    ]
-  },
-  {
     "date": "2026-12-07",
     "band": "Kovacs",
     "venue": "Gagarin 205, Athens",
@@ -180,19 +142,6 @@
   },
   {
     "date": "2026-12-18",
-    "band": "OLD MAN’S CHILD",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/old-mans-child/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-18",
     "band": "Old Man’s Child, Yoth Iria, Decipher",
     "venue": "Gagarin 205, Athens",
     "city": "athens",
@@ -303,19 +252,6 @@
     ]
   },
   {
-    "date": "2026-12-19",
-    "band": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/"
-      }
-    ]
-  },
-  {
     "date": "2026-12-20",
     "band": "inner:i, Hypostasis, Infected Minds",
     "venue": "Temple, Athens",
@@ -405,8 +341,12 @@
     "band": "Clan of Xymox",
     "venue": "Temple, Athens",
     "city": "athens",
-    "source": "Rocking.gr Future Agenda",
+    "source": "Rocking.gr Agenda",
     "links": [
+      {
+        "source": "Rocking.gr Agenda",
+        "url": "https://www.rocking.gr/agenda/2027/1/9/27459"
+      },
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/1/9/27459"
@@ -816,32 +756,6 @@
     ]
   },
   {
-    "date": "2027-03-31",
-    "band": "MOONSPELL +IOTUNN +TODOMAL",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/moonspell-iotunn-todomal/"
-      }
-    ]
-  },
-  {
-    "date": "2027-04-02",
-    "band": "FLORENCE ROAD",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/florence-road/"
-      }
-    ]
-  },
-  {
     "date": "2027-04-02",
     "band": "Storming The Gates Festival: Sad, Infernal Storm, Ktinos, Egata",
     "venue": "Temple, Athens",
@@ -903,19 +817,6 @@
       {
         "source": "Rocking.gr Future Agenda",
         "url": "https://www.rocking.gr/agenda/2027/4/24/27439"
-      }
-    ]
-  },
-  {
-    "date": "2027-05-07",
-    "band": "AS I LAY DYING",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
       }
     ]
   },
