@@ -40,19 +40,6 @@
   },
   {
     "date": "2026-12-18",
-    "band": "OLD MAN’S CHILD",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/old-mans-child/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-18",
     "band": "PAGAN live at Fuzz Club",
     "venue": "Venue TBA, Athens",
     "city": "athens",
@@ -74,19 +61,6 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/chelsea-wolfe/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-19",
-    "band": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/"
       }
     ]
   },
@@ -208,6 +182,19 @@
     ]
   },
   {
+    "date": "2027-03-20",
+    "band": "IGORRR",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/igorrr/"
+      }
+    ]
+  },
+  {
     "date": "2027-03-24",
     "band": "SOEN",
     "venue": "FLOYD, Athens",
@@ -217,6 +204,19 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/soen/"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-02",
+    "band": "FLORENCE ROAD",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/florence-road/"
       }
     ]
   },
