@@ -39,6 +39,32 @@
     ]
   },
   {
+    "date": "2026-12-14",
+    "band": "AMS Music Live στο 8ball",
+    "venue": "Eightball Club, Thessaloniki",
+    "city": "thessaloniki",
+    "source": "Eightball Club",
+    "links": [
+      {
+        "source": "Eightball Club",
+        "url": "https://eightballclub.gr/event/ams-music-live-%cf%83%cf%84%ce%bf-8ball-%ce%b4%ce%b5%cf%85%cf%84%ce%ad%cf%81%ce%b1-14-%ce%b4%ce%b5%ce%ba%ce%b5%ce%bc%ce%b2%cf%81%ce%af%ce%bf%cf%85/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "band": "OLD MAN’S CHILD",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/old-mans-child/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "band": "PAGAN live at Fuzz Club",
     "venue": "Venue TBA, Athens",
@@ -61,6 +87,19 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/chelsea-wolfe/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "band": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/"
       }
     ]
   },
@@ -182,19 +221,6 @@
     ]
   },
   {
-    "date": "2027-03-20",
-    "band": "IGORRR",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/igorrr/"
-      }
-    ]
-  },
-  {
     "date": "2027-03-24",
     "band": "SOEN",
     "venue": "FLOYD, Athens",
@@ -208,15 +234,15 @@
     ]
   },
   {
-    "date": "2027-04-02",
-    "band": "FLORENCE ROAD",
+    "date": "2027-05-07",
+    "band": "AS I LAY DYING",
     "venue": "Gagarin 205, Athens",
     "city": "athens",
     "source": "Gagarin 205 Announcements",
     "links": [
       {
         "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/florence-road/"
+        "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
       }
     ]
   },
@@ -230,6 +256,19 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/stratovarius/"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-13",
+    "band": "KARNIVOOL",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/karnivool/"
       }
     ]
   },
