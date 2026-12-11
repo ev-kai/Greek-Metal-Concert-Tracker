@@ -26,19 +26,6 @@
     ]
   },
   {
-    "date": "2026-12-11",
-    "band": "Release Athens 2027 / Five Finger Death Punch | Εισιτήρια online! | More.com",
-    "venue": "Venue TBA, Athens",
-    "city": "athens",
-    "source": "More.com Music Sitemap",
-    "links": [
-      {
-        "source": "More.com Music Sitemap",
-        "url": "https://www.more.com/gr-el/tickets/music/release-athens-2027/five-finger-death-punch/"
-      }
-    ]
-  },
-  {
     "date": "2026-12-12",
     "band": "NOUVELLE VAGUE",
     "venue": "Venue TBA, Athens",
@@ -100,6 +87,19 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/chelsea-wolfe/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "band": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/"
       }
     ]
   },
@@ -230,6 +230,58 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/soen/"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-31",
+    "band": "MOONSPELL +IOTUNN +TODOMAL",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/moonspell-iotunn-todomal/"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-02",
+    "band": "FLORENCE ROAD",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/florence-road/"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-10",
+    "band": "INSPIRAL CARPETS",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/inspiral-carpets-2/"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-07",
+    "band": "AS I LAY DYING",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
       }
     ]
   },
