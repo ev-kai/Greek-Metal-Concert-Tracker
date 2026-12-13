@@ -1,18 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "band": "NOUVELLE VAGUE",
-    "venue": "Venue TBA, Athens",
-    "city": "athens",
-    "source": "Fuzz Club",
-    "links": [
-      {
-        "source": "Fuzz Club",
-        "url": "https://www.fuzzclub.gr/event/nouvelle-vague-2026/"
-      }
-    ]
-  },
-  {
     "date": "2026-12-14",
     "band": "AMS Music Live στο 8ball",
     "venue": "Eightball Club, Thessaloniki",
@@ -22,19 +9,6 @@
       {
         "source": "Eightball Club",
         "url": "https://eightballclub.gr/event/ams-music-live-%cf%83%cf%84%ce%bf-8ball-%ce%b4%ce%b5%cf%85%cf%84%ce%ad%cf%81%ce%b1-14-%ce%b4%ce%b5%ce%ba%ce%b5%ce%bc%ce%b2%cf%81%ce%af%ce%bf%cf%85/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "band": "OLD MAN’S CHILD",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/old-mans-child/"
       }
     ]
   },
@@ -61,19 +35,6 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/chelsea-wolfe/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-19",
-    "band": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/"
       }
     ]
   },
@@ -130,19 +91,6 @@
     ]
   },
   {
-    "date": "2027-02-14",
-    "band": "GRANDSON",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/grandson-2/"
-      }
-    ]
-  },
-  {
     "date": "2027-02-20",
     "band": "Villagers Of Ioannina City",
     "venue": "Venue TBA, Athens",
@@ -152,19 +100,6 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/villagers-of-ioannina-city/"
-      }
-    ]
-  },
-  {
-    "date": "2027-03-04",
-    "band": "UP THE HAMMERS XXI",
-    "venue": "Gagarin205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205",
-    "links": [
-      {
-        "source": "Gagarin 205",
-        "url": "https://gagarin205.gr/event/up-the-hammers-xxi/"
       }
     ]
   },
@@ -208,45 +143,6 @@
     ]
   },
   {
-    "date": "2027-04-02",
-    "band": "FLORENCE ROAD",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/florence-road/"
-      }
-    ]
-  },
-  {
-    "date": "2027-04-10",
-    "band": "INSPIRAL CARPETS",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/inspiral-carpets-2/"
-      }
-    ]
-  },
-  {
-    "date": "2027-05-07",
-    "band": "AS I LAY DYING",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
-      }
-    ]
-  },
-  {
     "date": "2027-06-09",
     "band": "Stratovarius",
     "venue": "FLOYD, Athens",
@@ -282,6 +178,19 @@
       {
         "source": "Fuzz Club",
         "url": "https://www.fuzzclub.gr/event/discharge/"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-12",
+    "band": "NOUVELLE VAGUE",
+    "venue": "Venue TBA, Athens",
+    "city": "athens",
+    "source": "Fuzz Club",
+    "links": [
+      {
+        "source": "Fuzz Club",
+        "url": "https://www.fuzzclub.gr/event/nouvelle-vague-2026/"
       }
     ]
   }
