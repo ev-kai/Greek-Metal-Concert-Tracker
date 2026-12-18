@@ -1,6 +1,19 @@
 [
   {
     "date": "2026-12-18",
+    "band": "OLD MAN’S CHILD",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/old-mans-child/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
     "band": "PAGAN live at Fuzz Club",
     "venue": "Venue TBA, Athens",
     "city": "athens",
@@ -22,6 +35,19 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/chelsea-wolfe/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "band": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/"
       }
     ]
   },
@@ -78,6 +104,19 @@
     ]
   },
   {
+    "date": "2027-02-14",
+    "band": "GRANDSON",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/grandson-2/"
+      }
+    ]
+  },
+  {
     "date": "2027-02-20",
     "band": "Villagers Of Ioannina City",
     "venue": "Venue TBA, Athens",
@@ -87,6 +126,19 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/villagers-of-ioannina-city/"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-04",
+    "band": "UP THE HAMMERS XXI",
+    "venue": "Gagarin205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205",
+    "links": [
+      {
+        "source": "Gagarin 205",
+        "url": "https://gagarin205.gr/event/up-the-hammers-xxi/"
       }
     ]
   },
@@ -126,6 +178,32 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/soen/"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-31",
+    "band": "MOONSPELL +IOTUNN +TODOMAL",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/moonspell-iotunn-todomal/"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-10",
+    "band": "INSPIRAL CARPETS",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/inspiral-carpets-2/"
       }
     ]
   },
