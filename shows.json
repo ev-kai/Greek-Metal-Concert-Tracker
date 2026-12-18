@@ -169,6 +169,19 @@
     ]
   },
   {
+    "date": "2027-03-19",
+    "band": "TARJA",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/tarja/"
+      }
+    ]
+  },
+  {
     "date": "2027-03-24",
     "band": "SOEN",
     "venue": "FLOYD, Athens",
@@ -182,15 +195,15 @@
     ]
   },
   {
-    "date": "2027-03-31",
-    "band": "MOONSPELL +IOTUNN +TODOMAL",
+    "date": "2027-04-02",
+    "band": "FLORENCE ROAD",
     "venue": "Gagarin 205, Athens",
     "city": "athens",
     "source": "Gagarin 205 Announcements",
     "links": [
       {
         "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/moonspell-iotunn-todomal/"
+        "url": "https://gagarin205.gr/event/florence-road/"
       }
     ]
   },
@@ -208,6 +221,19 @@
     ]
   },
   {
+    "date": "2027-05-07",
+    "band": "AS I LAY DYING",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
+      }
+    ]
+  },
+  {
     "date": "2027-06-09",
     "band": "Stratovarius",
     "venue": "FLOYD, Athens",
@@ -217,6 +243,19 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/stratovarius/"
+      }
+    ]
+  },
+  {
+    "date": "2027-09-13",
+    "band": "KARNIVOOL",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/karnivool/"
       }
     ]
   },
