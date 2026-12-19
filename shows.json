@@ -156,6 +156,19 @@
     ]
   },
   {
+    "date": "2027-03-31",
+    "band": "MOONSPELL +IOTUNN +TODOMAL",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/moonspell-iotunn-todomal/"
+      }
+    ]
+  },
+  {
     "date": "2027-04-10",
     "band": "INSPIRAL CARPETS",
     "venue": "Gagarin 205, Athens",
@@ -178,19 +191,6 @@
       {
         "source": "Gagarin 205 Announcements",
         "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
-      }
-    ]
-  },
-  {
-    "date": "2027-05-21",
-    "band": "VED BUENS ENDE",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/ved-buens-ende/"
       }
     ]
   },
