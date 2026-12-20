@@ -1,31 +1,5 @@
 [
   {
-    "date": "2026-12-19",
-    "band": "Chelsea Wolfe",
-    "venue": "Venue TBA, Athens",
-    "city": "athens",
-    "source": "Floyd",
-    "links": [
-      {
-        "source": "Floyd",
-        "url": "https://www.floyd.gr/event/chelsea-wolfe/"
-      }
-    ]
-  },
-  {
-    "date": "2026-12-19",
-    "band": "JAMESON CONNECTS \\\\ GOD IS AN ASTRONAUT",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/jameson-connects-god-is-an-astronaut/"
-      }
-    ]
-  },
-  {
     "date": "2026-12-24",
     "band": "1000mods",
     "venue": "Venue TBA, Athens",
@@ -156,6 +130,19 @@
     ]
   },
   {
+    "date": "2027-04-02",
+    "band": "FLORENCE ROAD",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/florence-road/"
+      }
+    ]
+  },
+  {
     "date": "2027-04-10",
     "band": "INSPIRAL CARPETS",
     "venue": "Gagarin 205, Athens",
@@ -178,6 +165,19 @@
       {
         "source": "Gagarin 205 Announcements",
         "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-21",
+    "band": "VED BUENS ENDE",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/ved-buens-ende/"
       }
     ]
   },
@@ -256,6 +256,19 @@
       {
         "source": "Fuzz Club",
         "url": "https://www.fuzzclub.gr/event/pagan-live-at-fuzz-club/"
+      }
+    ]
+  },
+  {
+    "date": "2027-12-19",
+    "band": "Chelsea Wolfe",
+    "venue": "Venue TBA, Athens",
+    "city": "athens",
+    "source": "Floyd",
+    "links": [
+      {
+        "source": "Floyd",
+        "url": "https://www.floyd.gr/event/chelsea-wolfe/"
       }
     ]
   }
