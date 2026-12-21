@@ -117,32 +117,6 @@
     ]
   },
   {
-    "date": "2027-03-19",
-    "band": "TARJA",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/tarja/"
-      }
-    ]
-  },
-  {
-    "date": "2027-03-20",
-    "band": "IGORRR",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/igorrr/"
-      }
-    ]
-  },
-  {
     "date": "2027-03-24",
     "band": "SOEN",
     "venue": "FLOYD, Athens",
@@ -178,19 +152,6 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/stratovarius/"
-      }
-    ]
-  },
-  {
-    "date": "2027-09-13",
-    "band": "KARNIVOOL",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/karnivool/"
       }
     ]
   },
