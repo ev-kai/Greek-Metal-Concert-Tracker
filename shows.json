@@ -130,6 +130,19 @@
     ]
   },
   {
+    "date": "2027-04-03",
+    "band": "TURBOFLOW3000 x DRAMACHINE live in Athens",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/turboflow3000-x-dramachine-live-in-athens/"
+      }
+    ]
+  },
+  {
     "date": "2027-04-10",
     "band": "INSPIRAL CARPETS",
     "venue": "Gagarin 205, Athens",
@@ -139,6 +152,19 @@
       {
         "source": "Gagarin 205 Announcements",
         "url": "https://gagarin205.gr/event/inspiral-carpets-2/"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-07",
+    "band": "AS I LAY DYING",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
       }
     ]
   },
@@ -191,19 +217,6 @@
       {
         "source": "Fuzz Club",
         "url": "https://www.fuzzclub.gr/event/nouvelle-vague-2026/"
-      }
-    ]
-  },
-  {
-    "date": "2027-12-18",
-    "band": "OLD MAN’S CHILD",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/old-mans-child/"
       }
     ]
   },
