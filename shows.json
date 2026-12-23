@@ -66,6 +66,32 @@
   },
   {
     "date": "2027-02-20",
+    "band": "Elysion – Special Guests: MamaSingsFire – Sebia",
+    "venue": "Venue TBA, Other city, Other city, Other city",
+    "city": "other",
+    "source": "Fuzz Club",
+    "links": [
+      {
+        "source": "Fuzz Club",
+        "url": "https://www.fuzzclub.gr/event/elysion-special-guests-mamasingsfire-sebia/"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-20",
+    "band": "Elysion – Special Guests: MamaSingsFire – Sebia",
+    "venue": "Venue TBA, Athens",
+    "city": "athens",
+    "source": "Fuzz Club",
+    "links": [
+      {
+        "source": "Fuzz Club",
+        "url": "https://www.fuzzclub.gr/event/elysion-special-guests-mamasingsfire-sebia/"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-20",
     "band": "Villagers Of Ioannina City",
     "venue": "Venue TBA, Athens",
     "city": "athens",
@@ -74,6 +100,19 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/villagers-of-ioannina-city/"
+      }
+    ]
+  },
+  {
+    "date": "2027-02-25",
+    "band": "Laibach",
+    "venue": "Venue TBA, Athens",
+    "city": "athens",
+    "source": "Fuzz Club",
+    "links": [
+      {
+        "source": "Fuzz Club",
+        "url": "https://www.fuzzclub.gr/event/laibach-2/"
       }
     ]
   },
@@ -100,6 +139,19 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/planet-of-zeus-2027/"
+      }
+    ]
+  },
+  {
+    "date": "2027-03-17",
+    "band": "CARCASS",
+    "venue": "Fuzz Club, Athens",
+    "city": "athens",
+    "source": "Fuzz Club",
+    "links": [
+      {
+        "source": "Fuzz Club",
+        "url": "https://www.fuzzclub.gr/event/carcass/"
       }
     ]
   },
@@ -143,6 +195,19 @@
     ]
   },
   {
+    "date": "2027-04-09",
+    "band": "GAEREA",
+    "venue": "Fuzz Club, Athens",
+    "city": "athens",
+    "source": "Fuzz Club",
+    "links": [
+      {
+        "source": "Fuzz Club",
+        "url": "https://www.fuzzclub.gr/event/gaerea/"
+      }
+    ]
+  },
+  {
     "date": "2027-04-10",
     "band": "INSPIRAL CARPETS",
     "venue": "Gagarin 205, Athens",
@@ -178,58 +243,6 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/stratovarius/"
-      }
-    ]
-  },
-  {
-    "date": "2027-12-05",
-    "band": "FUNDRACAR",
-    "venue": "Venue TBA, Athens",
-    "city": "athens",
-    "source": "Fuzz Club",
-    "links": [
-      {
-        "source": "Fuzz Club",
-        "url": "https://www.fuzzclub.gr/event/fundracar/"
-      }
-    ]
-  },
-  {
-    "date": "2027-12-11",
-    "band": "Discharge",
-    "venue": "Venue TBA, Athens",
-    "city": "athens",
-    "source": "Fuzz Club",
-    "links": [
-      {
-        "source": "Fuzz Club",
-        "url": "https://www.fuzzclub.gr/event/discharge/"
-      }
-    ]
-  },
-  {
-    "date": "2027-12-12",
-    "band": "NOUVELLE VAGUE",
-    "venue": "Venue TBA, Athens",
-    "city": "athens",
-    "source": "Fuzz Club",
-    "links": [
-      {
-        "source": "Fuzz Club",
-        "url": "https://www.fuzzclub.gr/event/nouvelle-vague-2026/"
-      }
-    ]
-  },
-  {
-    "date": "2027-12-18",
-    "band": "PAGAN live at Fuzz Club",
-    "venue": "Venue TBA, Athens",
-    "city": "athens",
-    "source": "Fuzz Club",
-    "links": [
-      {
-        "source": "Fuzz Club",
-        "url": "https://www.fuzzclub.gr/event/pagan-live-at-fuzz-club/"
       }
     ]
   }
