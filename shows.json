@@ -117,6 +117,19 @@
     ]
   },
   {
+    "date": "2027-02-27",
+    "band": "ΧΑΤ ΤΡΙΚ & ΟΜΙΧΛΗ",
+    "venue": "Venue TBA, Athens",
+    "city": "athens",
+    "source": "Fuzz Club",
+    "links": [
+      {
+        "source": "Fuzz Club",
+        "url": "https://www.fuzzclub.gr/event/%cf%87%ce%b1%cf%84-%cf%84%cf%81%ce%b9%ce%ba-%ce%bf%ce%bc%ce%b9%cf%87%ce%bb%ce%b7/"
+      }
+    ]
+  },
+  {
     "date": "2027-03-04",
     "band": "UP THE HAMMERS XXI",
     "venue": "Gagarin205, Athens",
@@ -169,19 +182,6 @@
     ]
   },
   {
-    "date": "2027-03-19",
-    "band": "TARJA",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/tarja/"
-      }
-    ]
-  },
-  {
     "date": "2027-03-20",
     "band": "IGORRR",
     "venue": "Gagarin 205, Athens",
@@ -208,32 +208,6 @@
     ]
   },
   {
-    "date": "2027-03-31",
-    "band": "MOONSPELL +IOTUNN +TODOMAL",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/moonspell-iotunn-todomal/"
-      }
-    ]
-  },
-  {
-    "date": "2027-04-02",
-    "band": "FLORENCE ROAD",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/florence-road/"
-      }
-    ]
-  },
-  {
     "date": "2027-04-03",
     "band": "TURBOFLOW3000 x DRAMACHINE live in Athens",
     "venue": "Gagarin 205, Athens",
@@ -243,19 +217,6 @@
       {
         "source": "Gagarin 205 Announcements",
         "url": "https://gagarin205.gr/event/turboflow3000-x-dramachine-live-in-athens/"
-      }
-    ]
-  },
-  {
-    "date": "2027-04-09",
-    "band": "GAEREA",
-    "venue": "Fuzz Club, Athens",
-    "city": "athens",
-    "source": "Fuzz Club",
-    "links": [
-      {
-        "source": "Fuzz Club",
-        "url": "https://www.fuzzclub.gr/event/gaerea/"
       }
     ]
   },
@@ -286,19 +247,6 @@
     ]
   },
   {
-    "date": "2027-05-21",
-    "band": "VED BUENS ENDE",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/ved-buens-ende/"
-      }
-    ]
-  },
-  {
     "date": "2027-06-09",
     "band": "Stratovarius",
     "venue": "FLOYD, Athens",
@@ -308,19 +256,6 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/stratovarius/"
-      }
-    ]
-  },
-  {
-    "date": "2027-09-13",
-    "band": "KARNIVOOL",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/karnivool/"
       }
     ]
   }
