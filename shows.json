@@ -182,19 +182,6 @@
     ]
   },
   {
-    "date": "2027-04-02",
-    "band": "FLORENCE ROAD",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/florence-road/"
-      }
-    ]
-  },
-  {
     "date": "2027-04-03",
     "band": "TURBOFLOW3000 x DRAMACHINE live in Athens",
     "venue": "Gagarin 205, Athens",
@@ -230,19 +217,6 @@
       {
         "source": "Gagarin 205 Announcements",
         "url": "https://gagarin205.gr/event/inspiral-carpets-2/"
-      }
-    ]
-  },
-  {
-    "date": "2027-05-07",
-    "band": "AS I LAY DYING",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
       }
     ]
   },
