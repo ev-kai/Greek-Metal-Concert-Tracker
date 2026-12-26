@@ -39,6 +39,19 @@
     ]
   },
   {
+    "date": "2027-02-14",
+    "band": "GRANDSON",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/grandson-2/"
+      }
+    ]
+  },
+  {
     "date": "2027-02-20",
     "band": "Elysion – Special Guests: MamaSingsFire – Sebia",
     "venue": "Venue TBA, Other city, Other city, Other city",
@@ -104,6 +117,19 @@
     ]
   },
   {
+    "date": "2027-03-04",
+    "band": "UP THE HAMMERS XXI",
+    "venue": "Gagarin205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205",
+    "links": [
+      {
+        "source": "Gagarin 205",
+        "url": "https://gagarin205.gr/event/up-the-hammers-xxi/"
+      }
+    ]
+  },
+  {
     "date": "2027-03-06",
     "band": "Planet of Zeus",
     "venue": "Venue TBA, Athens",
@@ -143,6 +169,19 @@
     ]
   },
   {
+    "date": "2027-03-20",
+    "band": "IGORRR",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/igorrr/"
+      }
+    ]
+  },
+  {
     "date": "2027-03-24",
     "band": "SOEN",
     "venue": "FLOYD, Athens",
@@ -152,6 +191,71 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/soen/"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-02",
+    "band": "FLORENCE ROAD",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/florence-road/"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-03",
+    "band": "TURBOFLOW3000 x DRAMACHINE live in Athens",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/turboflow3000-x-dramachine-live-in-athens/"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-10",
+    "band": "INSPIRAL CARPETS",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/inspiral-carpets-2/"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-07",
+    "band": "AS I LAY DYING",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-21",
+    "band": "VED BUENS ENDE",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/ved-buens-ende/"
       }
     ]
   },
