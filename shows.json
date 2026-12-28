@@ -156,19 +156,6 @@
     ]
   },
   {
-    "date": "2027-03-20",
-    "band": "IGORRR",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/igorrr/"
-      }
-    ]
-  },
-  {
     "date": "2027-03-24",
     "band": "SOEN",
     "venue": "FLOYD, Athens",
@@ -178,19 +165,6 @@
       {
         "source": "Floyd",
         "url": "https://www.floyd.gr/event/soen/"
-      }
-    ]
-  },
-  {
-    "date": "2027-03-31",
-    "band": "MOONSPELL +IOTUNN +TODOMAL",
-    "venue": "Gagarin 205, Athens",
-    "city": "athens",
-    "source": "Gagarin 205 Announcements",
-    "links": [
-      {
-        "source": "Gagarin 205 Announcements",
-        "url": "https://gagarin205.gr/event/moonspell-iotunn-todomal/"
       }
     ]
   },
@@ -243,6 +217,19 @@
       {
         "source": "Gagarin 205 Announcements",
         "url": "https://gagarin205.gr/event/as-i-lay-dying-2/"
+      }
+    ]
+  },
+  {
+    "date": "2027-05-21",
+    "band": "VED BUENS ENDE",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/ved-buens-ende/"
       }
     ]
   },
