@@ -234,6 +234,32 @@
     ]
   },
   {
+    "date": "2027-04-09",
+    "band": "GAEREA",
+    "venue": "Fuzz Club, Athens",
+    "city": "athens",
+    "source": "Fuzz Club",
+    "links": [
+      {
+        "source": "Fuzz Club",
+        "url": "https://www.fuzzclub.gr/event/gaerea/"
+      }
+    ]
+  },
+  {
+    "date": "2027-04-10",
+    "band": "Asphyx & Suicidal Angels",
+    "venue": "Venue TBA, Athens",
+    "city": "athens",
+    "source": "Fuzz Club",
+    "links": [
+      {
+        "source": "Fuzz Club",
+        "url": "https://www.fuzzclub.gr/event/asphyx-suicidal-angels/"
+      }
+    ]
+  },
+  {
     "date": "2027-04-10",
     "band": "INSPIRAL CARPETS",
     "venue": "Gagarin 205, Athens",
@@ -260,6 +286,19 @@
     ]
   },
   {
+    "date": "2027-05-13",
+    "band": "CRIMSON GLORY & OMEN",
+    "venue": "Gagarin 205, Athens",
+    "city": "athens",
+    "source": "Gagarin 205 Announcements",
+    "links": [
+      {
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/crimson-glory-omen/"
+      }
+    ]
+  },
+  {
     "date": "2027-06-09",
     "band": "Stratovarius",
     "venue": "FLOYD, Athens",
@@ -273,15 +312,15 @@
     ]
   },
   {
-    "date": "2027-12-26",
-    "band": "OZZY FOREVER – Vol.2",
-    "venue": "Venue TBA, Athens",
+    "date": "2027-09-13",
+    "band": "KARNIVOOL",
+    "venue": "Gagarin 205, Athens",
     "city": "athens",
-    "source": "Fuzz Club",
+    "source": "Gagarin 205 Announcements",
     "links": [
       {
-        "source": "Fuzz Club",
-        "url": "https://www.fuzzclub.gr/event/tribute-to-ozzy-osbourne/"
+        "source": "Gagarin 205 Announcements",
+        "url": "https://gagarin205.gr/event/karnivool/"
       }
     ]
   }
